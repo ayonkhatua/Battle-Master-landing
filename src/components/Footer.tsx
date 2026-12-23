@@ -11,7 +11,7 @@ const Footer = () => {
         
         {/* Brand Name & Tagline */}
         <div className="text-center md:text-left">
-          <h3 className="text-xl font-black text-white tracking-widest">BATTLE MASTER</h3>
+          <h3 className="text-xl font-black text-white tracking-widest">BATTLE MASTER OFFICIAL</h3>
           <p className="text-sm mt-1">Play • Compete • Earn</p>
         </div>
 
@@ -29,7 +29,7 @@ const Footer = () => {
 
       {/* Copyright Line */}
       <div className="max-w-4xl mx-auto mt-8 pt-6 border-t border-slate-800/50 text-center text-xs">
-        <p>&copy; {currentYear} Battle Master. All rights reserved.</p>
+        <p>&copy; {currentYear} Battle Master Official. All rights reserved.</p>
       </div>
     </footer>
   );

@@ -79,7 +79,7 @@ export default function Reviews() {
         
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-5xl font-black mb-4">PLAYER <span className="text-indigo-400">REVIEWS</span></h2>
-          <p className="text-slate-400">See what our pro players have to say about Battle Master.</p>
+          <p className="text-slate-400">See what our pro players have to say about Battle Master Official.</p>
         </div>
 
         {/* Rating Form */}

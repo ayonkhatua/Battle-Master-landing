@@ -38,7 +38,7 @@ export default function PrivacyPolicy() {
             <div>
               <h2 className="text-2xl font-bold text-white mb-3">1. Information Collection</h2>
               <p className="leading-relaxed">
-                When you register on <span className="text-white font-semibold">Battle Master</span>, we collect essential personal details required to create your account, such as your 
+                When you register on <span className="text-white font-semibold">Battle Master Official</span>, we collect essential personal details required to create your account, such as your 
                 <span className="text-indigo-300 italic"> username, email address, and phone number.</span> We only collect information that you voluntarily provide to us.
               </p>
             </div>
@@ -72,7 +72,7 @@ export default function PrivacyPolicy() {
             <div>
               <h2 className="text-2xl font-bold text-white mb-3">3. Coins & Financial Security</h2>
               <p className="leading-relaxed">
-                All coins in your <span className="text-white font-semibold">Battle Master Wallet</span> (including deposits, winnings, and bonuses) are intended strictly for in-app tournament entries. 
+                All coins in your <span className="text-white font-semibold">Battle Master Official Wallet</span> (including deposits, winnings, and bonuses) are intended strictly for in-app tournament entries. 
                 All payment transactions are handled through secure, encrypted payment gateways to ensure your financial safety.
               </p>
             </div>
