@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://battlemasterofficial.vercel.app"),
   
   // 🌟 FIX 1: App Name Explicitly define karna
-  applicationName: "Battle Master",
+  applicationName: "Battle Master Official",
   
   // 🌟 Google Site Verification
   verification: {
@@ -18,17 +18,17 @@ export const metadata: Metadata = {
   },
 
   // 🌟 Primary Meta Tags
-  title: "Battle Master - Play Free Fire Tournaments & Earn Coins",
-  description: "Join Battle Master, the ultimate platform for Free Fire custom room tournaments. Play Solo, Duo, or Squad matches and win real prizes daily!",
+  title: "Battle Master Official - Play Free Fire Tournaments & Earn Coins",
+  description: "Join Battle Master Official, the ultimate platform for Free Fire custom room tournaments. Play Solo, Duo, or Squad matches and win real prizes daily!",
   keywords: [
-    "Battle Master", 
+    "Battle Master Official", 
     "Free Fire Tournaments", 
     "FF Custom Room", 
     "Esports App", 
     "Earn Money Playing FF", 
-    "Battle Master App"
+    "Battle Master Official App"
   ],
-  authors: [{ name: "Battle Master Team" }],
+  authors: [{ name: "Battle Master Official Team" }],
   
   // 🌟 Canonical Link
   alternates: {
@@ -44,10 +44,10 @@ export const metadata: Metadata = {
   
   // 🌟 Open Graph
   openGraph: {
-    title: "Battle Master - Play & Earn",
+    title: "Battle Master Official - Play & Earn",
     description: "The best Free Fire tournament app for mobile gamers. Join daily custom rooms and win real coins per kill!",
     url: "https://battlemasterofficial.vercel.app",
-    siteName: "Battle Master", // Ye bhi Google padhta hai
+    siteName: "Battle Master Official", // Ye bhi Google padhta hai
     images: [
       {
         url: "/logo.png", 
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   // 🌟 Twitter Card
   twitter: {
     card: "summary", 
-    title: "Battle Master - Free Fire Esports",
+    title: "Battle Master Official - Free Fire Esports",
     description: "Join daily FF custom rooms and win real rewards!",
     images: ["/logo.png"], 
   },
@@ -84,7 +84,7 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
-              "name": "Battle Master",
+              "name": "Battle Master Official",
               "url": "https://battlemasterofficial.vercel.app/"
             })
           }}

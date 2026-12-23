@@ -89,7 +89,7 @@ export default function Hero() {
       try {
         const link = document.createElement("a");
         link.href = "/battle-master.apk";
-        link.download = "BattleMaster.apk";
+        link.download = "BattleMasterOfficial.apk";
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);
@@ -112,10 +112,10 @@ export default function Hero() {
         <div className="max-w-7xl mx-auto px-6 py-6 flex items-center gap-4">
           <div className="relative w-12 h-12 rounded-full overflow-hidden border-2 border-indigo-500/40 shadow-[0_0_15px_rgba(99,102,241,0.3)]">
             {/* Logo ko public folder se utha raha hai */}
-            <Image src="/logo.png" alt="Battle Master Logo" fill className="object-cover" unoptimized />
+            <Image src="/logo.png" alt="Battle Master Official Logo" fill className="object-cover" unoptimized />
           </div>
-          <span className="text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white to-slate-400 tracking-widest uppercase">
-            Battle Master
+          <span className="text-lg sm:text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white to-slate-400 tracking-wider sm:tracking-widest uppercase">
+            Battle Master Official
           </span>
         </div>
       </div>
@@ -203,7 +203,7 @@ export default function Hero() {
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-1/3 h-7 bg-slate-800 rounded-b-3xl z-20 flex justify-center items-end pb-1.5">
                <div className="w-12 h-1.5 bg-slate-900 rounded-full"></div>
             </div>
-            <Image src="/app-screen-1.png" alt="Battle Master Gameplay" fill className="object-cover z-10" priority unoptimized />
+            <Image src="/app-screen-1.png" alt="Battle Master Official Gameplay" fill className="object-cover z-10" priority unoptimized />
             <div className="absolute inset-0 shadow-[inset_0_0_20px_rgba(0,0,0,0.8)] z-10 pointer-events-none" />
           </div>
           <div className="absolute -top-10 -right-10 w-32 h-32 bg-indigo-500/20 rounded-full blur-2xl -z-10" />
